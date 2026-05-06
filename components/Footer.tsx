@@ -10,7 +10,7 @@ export function Footer() {
         <ul className="flex gap-8">
           <li>
             <a
-              href="https://instagram.com/"
+              href="https://www.instagram.com/omarradwanart?igsh=MXhkYnczNWduMXJ5cg%3D%3D&utm_source=qr"
               target="_blank"
               rel="noopener noreferrer"
               className="transition-colors hover:text-ink focus:outline-none focus-visible:text-ink"
