@@ -49,7 +49,7 @@ export default async function ArtworkDetailPage({
         alt={`${artwork.medium} drawing titled ${artwork.title} by Omar Radwan`}
         width={artwork.width}
         height={artwork.height}
-        priority
+        preload
         sizes="(max-width: 640px) 100vw, 640px"
         className="mx-auto h-auto w-full max-w-[640px]"
       />

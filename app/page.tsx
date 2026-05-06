@@ -10,7 +10,7 @@ export default function HomePage() {
             src="/stuff.jpeg"
             alt="Featured drawing by Omar Radwan"
             fill
-            priority
+            preload
             sizes="(max-width: 768px) 100vw, 768px"
             className="object-cover"
           />

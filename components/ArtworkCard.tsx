@@ -2,7 +2,13 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Artwork } from "@/data/artworks";
 
-export function ArtworkCard({ artwork }: { artwork: Artwork }) {
+export function ArtworkCard({
+  artwork,
+  preload = false,
+}: {
+  artwork: Artwork;
+  preload?: boolean;
+}) {
   return (
     <Link
       href={`/selected-work/${artwork.slug}`}
@@ -14,6 +20,7 @@ export function ArtworkCard({ artwork }: { artwork: Artwork }) {
           src={artwork.image}
           alt={`${artwork.medium} drawing titled ${artwork.title} by Omar Radwan`}
           fill
+          preload={preload}
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           className="object-cover object-center transition-opacity duration-700 ease-out group-hover:opacity-85"
         />
