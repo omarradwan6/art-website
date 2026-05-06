@@ -14,20 +14,6 @@ export type Artwork = {
 
 export const artworks: Artwork[] = [
   {
-    slug: "ballerina",
-    title: "Untitled",
-    year: "2026",
-    medium: "Mixed media on watercolor paper",
-    size: "42 × 59 cm",
-    description: "",
-    availability: "Available",
-    image: "/ballet.jpeg",
-    width: 3167,
-    height: 2826,
-    blurDataURL:
-      "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoKAAkABABoJaQAAlyi/jSqVAD+8TvinzEUH8TINxEdzrZBuXzKW3s8xK57AR/5+AAAAA==",
-  },
-  {
     slug: "liv-back",
     title: "Untitled",
     year: "2025",
@@ -68,6 +54,20 @@ export const artworks: Artwork[] = [
     height: 3510,
     blurDataURL:
       "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoKAAwABABoJZQAAwB5nJKLAAD+pfRE0AyqTmjcD4hvKtoBx8Qd6pDgAAA=",
+  },
+  {
+    slug: "ballerina",
+    title: "Untitled",
+    year: "2026",
+    medium: "Mixed media on watercolor paper",
+    size: "42 × 59 cm",
+    description: "",
+    availability: "Available",
+    image: "/ballet.jpeg",
+    width: 3167,
+    height: 2826,
+    blurDataURL:
+      "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoKAAkABABoJaQAAlyi/jSqVAD+8TvinzEUH8TINxEdzrZBuXzKW3s8xK57AR/5+AAAAA==",
   },
   {
     slug: "standing",

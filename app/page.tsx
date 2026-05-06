@@ -24,10 +24,10 @@ export default function HomePage() {
           <h1 className="font-serif text-5xl leading-tight text-ink sm:text-6xl">
             Omar Radwan
           </h1>
-          <p className="mx-auto max-w-md text-lg leading-relaxed text-muted">
+          {/* <p className="mx-auto max-w-md text-lg leading-relaxed text-muted">
             Realistic drawings exploring solitude, presence, and the existential
             weight of the human figure.
-          </p>
+          </p> */}
           <div className="pt-4">
             <Link
               href="/selected-work"
