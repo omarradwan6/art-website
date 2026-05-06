@@ -9,6 +9,7 @@ export type Artwork = {
   image: string;
   width: number;
   height: number;
+  blurDataURL: string;
 };
 
 export const artworks: Artwork[] = [
@@ -23,6 +24,8 @@ export const artworks: Artwork[] = [
     image: "/ballet.jpeg",
     width: 3167,
     height: 2826,
+    blurDataURL:
+      "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoKAAkABABoJaQAAlyi/jSqVAD+8TvinzEUH8TINxEdzrZBuXzKW3s8xK57AR/5+AAAAA==",
   },
   {
     slug: "liv-back",
@@ -35,6 +38,8 @@ export const artworks: Artwork[] = [
     image: "/side.jpeg",
     width: 3448,
     height: 2591,
+    blurDataURL:
+      "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADQAQCdASoKAAcABABoJZwC7AERHt23QAD+8bM3Zd5To5U0VjL+xyyL2a89AAAA",
   },
   {
     slug: "liv-veiled",
@@ -47,6 +52,8 @@ export const artworks: Artwork[] = [
     image: "/4.jpeg",
     width: 800,
     height: 1000,
+    blurDataURL:
+      "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoKAAoABABoJZQAAlxbaF5KQADgE7ess8JtSarAd9XFP2sS19G7ZAsIelmAAA==",
   },
   {
     slug: "Alyssa",
@@ -59,6 +66,8 @@ export const artworks: Artwork[] = [
     image: "/1.jpeg",
     width: 2755,
     height: 3510,
+    blurDataURL:
+      "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoKAAwABABoJZQAAwB5nJKLAAD+pfRE0AyqTmjcD4hvKtoBx8Qd6pDgAAA=",
   },
   {
     slug: "standing",
@@ -71,6 +80,8 @@ export const artworks: Artwork[] = [
     image: "/2.jpeg",
     width: 2366,
     height: 3279,
+    blurDataURL:
+      "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADwAQCdASoKAAwABABoJZwAAxPNoM9DagQA/nc33E4bUmdRfc3CSABAAAA=",
   },
   {
     slug: "Liv",
@@ -83,6 +94,8 @@ export const artworks: Artwork[] = [
     image: "/3.jpeg",
     width: 2618,
     height: 3744,
+    blurDataURL:
+      "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoKAA4ABABoJZQAAxNjS9st7oAA/oWAsH9Jb5wShhxPQFz4q4oH429WXpuIoAAA",
   },
   {
     slug: "sitting",
@@ -95,6 +108,8 @@ export const artworks: Artwork[] = [
     image: "/sitting.jpeg",
     width: 2618,
     height: 3744,
+    blurDataURL:
+      "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoKAAoABABoJZwAAudlgzw7AAD+8aNtDFVQlL0JRC914rKYs0f6WLzeg+cb+MvUzswgAA==",
   },
   {
     slug: "adhira",
@@ -107,6 +122,8 @@ export const artworks: Artwork[] = [
     image: "/sold.jpg",
     width: 2618,
     height: 3744,
+    blurDataURL:
+      "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoKAAsABABoJaQAAl1RJv5QAAD+6pUBKtZyeBxTsZDWngvb1hZDPX2Rb28RCrmVYi8Gxl7ykUqEAAAA",
   },
   {
     slug: "veiled",
@@ -119,6 +136,8 @@ export const artworks: Artwork[] = [
     image: "/veiled.jpg",
     width: 2618,
     height: 3744,
+    blurDataURL:
+      "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAQCdASoKAAsABABoJZQAAxOUU1pXYwAA/pOv1C6DnZ8W/C956QWzRlJix9HDgAA=",
   },
 ];
 

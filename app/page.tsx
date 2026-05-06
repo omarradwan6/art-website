@@ -1,6 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 
+const STUFF_BLUR =
+  "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoKAA0ABABoJYwCdADZuqvGN0AA/aQUyOcp2UWRgvSogB6Xrnh8B1OrNgPfg0kAjY9QaknyvzNK4oZFSFwequoMqbEAAA==";
+
 export default function HomePage() {
   return (
     <div className="mx-auto max-w-3xl px-6 py-20 sm:px-10 sm:py-32">
@@ -11,6 +14,8 @@ export default function HomePage() {
             alt="Featured drawing by Omar Radwan"
             fill
             preload
+            placeholder="blur"
+            blurDataURL={STUFF_BLUR}
             sizes="(max-width: 768px) 100vw, 768px"
             className="object-cover"
           />

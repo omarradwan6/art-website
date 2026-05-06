@@ -21,6 +21,8 @@ export function ArtworkCard({
           alt={`${artwork.medium} drawing titled ${artwork.title} by Omar Radwan`}
           fill
           preload={preload}
+          placeholder="blur"
+          blurDataURL={artwork.blurDataURL}
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           className="object-cover object-center transition-opacity duration-700 ease-out group-hover:opacity-85"
         />

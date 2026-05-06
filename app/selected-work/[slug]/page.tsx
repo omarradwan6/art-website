@@ -50,6 +50,8 @@ export default async function ArtworkDetailPage({
         width={artwork.width}
         height={artwork.height}
         preload
+        placeholder="blur"
+        blurDataURL={artwork.blurDataURL}
         sizes="(max-width: 640px) 100vw, 640px"
         className="mx-auto h-auto w-full max-w-[640px]"
       />
