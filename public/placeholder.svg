@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Artwork placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1816"/>
+      <stop offset="1" stop-color="#0f0f0e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <g fill="none" stroke="#2b2926" stroke-width="1">
+    <line x1="100" y1="200" x2="700" y2="200"/>
+    <line x1="100" y1="800" x2="700" y2="800"/>
+  </g>
+  <text x="400" y="510" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#9f978c" text-anchor="middle" letter-spacing="0.3em">PLACEHOLDER</text>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\Omar Radwan\\\\Documents\\\\Art Website\\\\art-website\\\\public\" -Recurse)",
+      "Bash(Select-Object FullName, Name)",
+      "Bash(Format-Table -AutoSize)",
+      "Bash(xxd -l 32 public/ballet.jpg)",
+      "Bash(xxd -l 32 public/ballet.heic)",
+      "Bash(magick --version)",
+      "Bash(ffmpeg -version)",
+      "Bash(node *)",
+      "Bash(xxd -l 4 public/ballet.jpg)",
+      "Bash(xxd *)"
+    ]
+  }
+}
