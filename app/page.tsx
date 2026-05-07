@@ -10,7 +10,7 @@ export default function HomePage() {
       <div className="space-y-16 sm:space-y-20">
         <div className="relative mx-auto aspect-[4/5] w-full overflow-hidden bg-surface">
           <Image
-            src="/stuff.jpeg"
+            src="/studio-flatlay-tools.jpg"
             alt="Featured drawing by Omar Radwan"
             fill
             preload
@@ -21,9 +21,9 @@ export default function HomePage() {
           />
         </div>
         <div className="space-y-10 text-center">
-          <h1 className="font-serif text-5xl leading-tight text-ink sm:text-6xl">
+          <h2 className="font-serif text-5xl leading-tight text-ink sm:text-6xl">
             Omar Radwan
-          </h1>
+          </h2>
           {/* <p className="mx-auto max-w-md text-lg leading-relaxed text-muted">
             Realistic drawings exploring solitude, presence, and the existential
             weight of the human figure.

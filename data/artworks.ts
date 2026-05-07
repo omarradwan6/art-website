@@ -21,7 +21,7 @@ export const artworks: Artwork[] = [
     size: "50 × 70 cm",
     description: "",
     availability: "Available",
-    image: "/side.jpeg",
+    image: "/figure-in-dress-side-view.jpg",
     width: 3448,
     height: 2591,
     blurDataURL:
@@ -35,7 +35,7 @@ export const artworks: Artwork[] = [
     size: "43 × 63 cm",
     description: "",
     availability: "Available",
-    image: "/4.jpeg",
+    image: "/portrait-woman-turban.jpg",
     width: 800,
     height: 1000,
     blurDataURL:
@@ -49,7 +49,7 @@ export const artworks: Artwork[] = [
     size: "55 × 75 cm",
     description: "",
     availability: "Available",
-    image: "/1.jpeg",
+    image: "/portrait-young-woman-long-hair.jpg",
     width: 2755,
     height: 3510,
     blurDataURL:
@@ -63,7 +63,7 @@ export const artworks: Artwork[] = [
     size: "42 × 59 cm",
     description: "",
     availability: "Available",
-    image: "/ballet.jpeg",
+    image: "/ballerina-back-tutu.jpg",
     width: 3167,
     height: 2826,
     blurDataURL:
@@ -77,7 +77,7 @@ export const artworks: Artwork[] = [
     size: "30 × 42 cm",
     description: "",
     availability: "Available",
-    image: "/2.jpeg",
+    image: "/portrait-woman-profile-tshirt.jpg",
     width: 2366,
     height: 3279,
     blurDataURL:
@@ -91,7 +91,7 @@ export const artworks: Artwork[] = [
     size: "32 × 45 cm",
     description: "",
     availability: "Available",
-    image: "/3.jpeg",
+    image: "/portrait-woman-bangs-long-hair.jpg",
     width: 2618,
     height: 3744,
     blurDataURL:
@@ -105,7 +105,7 @@ export const artworks: Artwork[] = [
     size: "32 × 45 cm",
     description: "",
     availability: "Sold",
-    image: "/sitting.jpeg",
+    image: "/seated-figure-back-draped.jpg",
     width: 2618,
     height: 3744,
     blurDataURL:
@@ -119,7 +119,7 @@ export const artworks: Artwork[] = [
     size: "60 × 80 cm",
     description: "",
     availability: "Sold",
-    image: "/sold.jpg",
+    image: "/curly-hair-woman-loose-shirt.jpg",
     width: 2618,
     height: 3744,
     blurDataURL:
@@ -133,7 +133,7 @@ export const artworks: Artwork[] = [
     size: "44 × 58 cm",
     description: "",
     availability: "Available",
-    image: "/veiled.jpg",
+    image: "/portrait-veiled-woman.jpg",
     width: 2618,
     height: 3744,
     blurDataURL:

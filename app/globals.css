@@ -7,7 +7,7 @@
   --color-muted: #9f978c;
   --color-rule: #2b2926;
   --color-accent: #b8a88a;
-  --font-sans: var(--font-manrope);
+  --font-sans: var(--font-playfair);
   --font-serif: var(--font-cormorant);
 }
 
@@ -21,7 +21,7 @@ body {
   background-color: var(--color-canvas);
   color: var(--color-ink);
   font-family: var(--font-sans);
-  font-weight: 300;
+  font-weight: 400;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }

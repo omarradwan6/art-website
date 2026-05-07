@@ -31,20 +31,16 @@ export default function BioPage() {
           </header>
           <div className="max-w-prose space-y-6 text-base leading-relaxed text-muted">
             <p>
-              Omar Radwan is a Cairo-based artist working primarily in graphite
-              and pastel. His work explores the human figure as a site of
-              solitude, silence, and existential tension.
+              Omar Radwan is a Cairo-based artist whose work focuses on
+              monochrome drawings. His drawings are rooted in realism, but his
+              focus is less on technical perfection and more on mood, presence,
+              and the quiet emotional weight of the human figure.
             </p>
             <p>
-              His drawings are realistic but not hyper-realistic, often focusing
-              on quiet, suspended human moments — figures caught in inward
-              attention, removed from spectacle.
-            </p>
-            <p>
-              Drawn to the language of classical figure study and the
-              atmosphere of late-19th-century European drawing, he uses
-              monochrome surfaces to slow the viewer down and bring weight to
-              ordinary postures.
+              He is interested in simple, honest images: a figure sitting, a
+              face in shadow, a moment of stillness. Through careful use of
+              light, form, and restraint, his work explores vulnerability,
+              introspection, and the feeling of being alone with oneself.
             </p>
           </div>
         </div>
