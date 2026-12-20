@@ -22,10 +22,10 @@ export const artworks: Artwork[] = [
     description: "",
     availability: "Available",
     image: "/reclining-figure-back-view.jpg",
-    width: 2000,
-    height: 1327,
+    width: 1566,
+    height: 1021,
     blurDataURL:
-      "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoKAAcAAUAmJZQCdAD5h57UwFgA/v32XfaITlu9xk62QzEPV6oq0zbFkB/VwG/Z4O2OqF29dFFkAWZ1CRcIG2hGE6uDpmAA",
+      "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoKAAcAAUAmJaQAAvjYZ4JaAAD+/nj/Gc7y5nkdEvJzHeazLpqeRHejsrxOO63TNkM88hhaUIAAAA==",
   },
   {
     slug: "liv-back",
