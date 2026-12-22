@@ -156,6 +156,20 @@ const artworkEntries: Artwork[] = [
     blurDataURL:
       "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAQCdASoKAAsABABoJZQAAxOUU1pXYwAA/pOv1C6DnZ8W/C956QWzRlJix9HDgAA=",
   },
+  {
+    slug: "portrait-2020",
+    title: "Portrait",
+    year: "2020",
+    medium: "Graphite and white chalk on toned paper",
+    size: "31 × 41 cm",
+    description: "",
+    availability: "Available",
+    image: "/portrait-young-woman-straight-hair.jpg",
+    width: 1398,
+    height: 2000,
+    blurDataURL:
+      "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoKAA4AAsBMJZwC7ADdqLVSDeFoAOJwpG7e/L+nXlAi6/hQDjuB2mwvTNhY/ofde+YQSeMtfaSfykKSngAAAA==",
+  },
 ];
 
 // Newest first by year; works from the same year keep their order above.
