@@ -43,7 +43,7 @@ export default async function ArtworkDetailPage({
   const { prev, next } = getAdjacentArtworks(slug);
 
   return (
-    <article className="mx-auto max-w-5xl px-6 py-20 sm:px-10 sm:py-28">
+    <article className="mx-auto max-w-5xl px-4 py-8 sm:px-10 sm:py-28">
       <Image
         src={artwork.image}
         alt={`${artwork.medium} drawing titled ${artwork.title} by Omar Radwan`}
@@ -56,7 +56,7 @@ export default async function ArtworkDetailPage({
         className="mx-auto h-auto w-full max-w-[640px]"
       />
 
-      <div className="mx-auto mt-20 max-w-3xl">
+      <div className="mx-auto mt-10 max-w-3xl sm:mt-20">
         <header className="space-y-3">
           <p className="text-[11px] uppercase tracking-[0.22em] text-muted">
             {artwork.year}
@@ -66,8 +66,8 @@ export default async function ArtworkDetailPage({
           </h1>
         </header>
 
-        <div className="mt-12 grid gap-12 sm:grid-cols-[2fr_1fr] sm:gap-16">
-          <p className="max-w-prose text-base leading-relaxed text-muted">
+        <div className="mt-8 grid gap-8 sm:mt-12 sm:grid-cols-[2fr_1fr] sm:gap-16">
+          <p className="max-w-prose text-base leading-relaxed text-muted empty:hidden sm:empty:block">
             {artwork.description}
           </p>
           <dl className="space-y-6">
@@ -80,7 +80,7 @@ export default async function ArtworkDetailPage({
 
       <nav
         aria-label="Artwork pagination"
-        className="mx-auto mt-32 flex max-w-3xl items-start justify-between gap-8 border-t border-rule pt-10"
+        className="mx-auto mt-16 flex max-w-3xl items-start justify-between gap-8 border-t border-rule pt-10 sm:mt-32"
       >
         {prev ? (
           <Link
