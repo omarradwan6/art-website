@@ -14,7 +14,7 @@ export type Artwork = {
   thumbnailPosition?: string;
 };
 
-export const artworks: Artwork[] = [
+const artworkEntries: Artwork[] = [
   {
     slug: "reclining",
     title: "Untitled",
@@ -157,6 +157,11 @@ export const artworks: Artwork[] = [
       "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAQCdASoKAAsABABoJZQAAxOUU1pXYwAA/pOv1C6DnZ8W/C956QWzRlJix9HDgAA=",
   },
 ];
+
+// Newest first by year; works from the same year keep their order above.
+export const artworks: Artwork[] = [...artworkEntries].sort(
+  (a, b) => Number(b.year) - Number(a.year),
+);
 
 export function getArtworkBySlug(slug: string): Artwork | undefined {
   return artworks.find((a) => a.slug === slug);
