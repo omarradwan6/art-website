@@ -129,6 +129,20 @@ const artworkEntries: Artwork[] = [
       "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADQAQCdASoKAAoABABoJZwAAudlgzw7AAD+8aNtDFVQlL0JRC914rKYs0f6WLzeg+cb+MvUzswgAA==",
   },
   {
+    slug: "portrait-2020",
+    title: "Portrait",
+    year: "2020",
+    medium: "Graphite and white chalk on toned paper",
+    size: "31 × 41 cm",
+    description: "",
+    availability: "Available",
+    image: "/portrait-young-woman-straight-hair.jpg",
+    width: 1398,
+    height: 2000,
+    blurDataURL:
+      "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoKAA4AAsBMJZwC7ADdqLVSDeFoAOJwpG7e/L+nXlAi6/hQDjuB2mwvTNhY/ofde+YQSeMtfaSfykKSngAAAA==",
+  },
+  {
     slug: "adhira",
     title: "Adhira",
     year: "2020",
@@ -155,20 +169,6 @@ const artworkEntries: Artwork[] = [
     height: 3744,
     blurDataURL:
       "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAQCdASoKAAsABABoJZQAAxOUU1pXYwAA/pOv1C6DnZ8W/C956QWzRlJix9HDgAA=",
-  },
-  {
-    slug: "portrait-2020",
-    title: "Portrait",
-    year: "2020",
-    medium: "Graphite and white chalk on toned paper",
-    size: "31 × 41 cm",
-    description: "",
-    availability: "Available",
-    image: "/portrait-young-woman-straight-hair.jpg",
-    width: 1398,
-    height: 2000,
-    blurDataURL:
-      "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoKAA4AAsBMJZwC7ADdqLVSDeFoAOJwpG7e/L+nXlAi6/hQDjuB2mwvTNhY/ofde+YQSeMtfaSfykKSngAAAA==",
   },
 ];
 
