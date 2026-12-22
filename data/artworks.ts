@@ -28,7 +28,7 @@ export const artworks: Artwork[] = [
     height: 1350,
     blurDataURL:
       "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoKAAcAAsBMJaQAAxPwXWzm3QAA/vX5lVJ7qEzWmwOkyUmW9cIIyPOmPqrzk4+XiGU6tIssAAA=",
-    thumbnailPosition: "left",
+    thumbnailPosition: "15% center",
   },
   {
     slug: "liv-back",
