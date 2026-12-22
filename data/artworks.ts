@@ -25,9 +25,9 @@ export const artworks: Artwork[] = [
     availability: "Available",
     image: "/reclining-figure-back-view.jpg",
     width: 2000,
-    height: 1350,
+    height: 1327,
     blurDataURL:
-      "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoKAAcAAsBMJaQAAxPwXWzm3QAA/vX5lVJ7qEzWmwOkyUmW9cIIyPOmPqrzk4+XiGU6tIssAAA=",
+      "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoKAAcAAsBMJaQAAxS4sYT+uAD+9fmVUp4L//eFg49LmKpQIoFbcEgFfJP6cFOMsfsg7YnmHHLAAAAA",
     thumbnailPosition: "15% center",
   },
   {
