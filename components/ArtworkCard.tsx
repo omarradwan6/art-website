@@ -25,6 +25,11 @@ export function ArtworkCard({
           blurDataURL={artwork.blurDataURL}
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           className="object-cover object-center transition-opacity duration-700 ease-out group-hover:opacity-85"
+          style={
+            artwork.thumbnailPosition
+              ? { objectPosition: artwork.thumbnailPosition }
+              : undefined
+          }
         />
       </div>
       <div className="mt-6 space-y-1.5">

@@ -10,6 +10,8 @@ export type Artwork = {
   width: number;
   height: number;
   blurDataURL: string;
+  /** CSS object-position for the cropped grid thumbnail; defaults to center. */
+  thumbnailPosition?: string;
 };
 
 export const artworks: Artwork[] = [
@@ -26,6 +28,7 @@ export const artworks: Artwork[] = [
     height: 1350,
     blurDataURL:
       "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoKAAcAAsBMJaQAAxPwXWzm3QAA/vX5lVJ7qEzWmwOkyUmW9cIIyPOmPqrzk4+XiGU6tIssAAA=",
+    thumbnailPosition: "left",
   },
   {
     slug: "liv-back",
