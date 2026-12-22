@@ -14,6 +14,20 @@ export type Artwork = {
 
 export const artworks: Artwork[] = [
   {
+    slug: "reclining",
+    title: "Untitled",
+    year: "2026",
+    medium: "Mixed media on watercolor paper",
+    size: "27 × 40 cm",
+    description: "",
+    availability: "Available",
+    image: "/reclining-figure-back-view.jpg",
+    width: 2000,
+    height: 1350,
+    blurDataURL:
+      "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoKAAcAAsBMJaQAAxPwXWzm3QAA/vX5lVJ7qEzWmwOkyUmW9cIIyPOmPqrzk4+XiGU6tIssAAA=",
+  },
+  {
     slug: "liv-back",
     title: "Untitled",
     year: "2025",
